@@ -11,7 +11,6 @@
             box-sizing: border-box;
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
         }
-
         body {
             background: #0F0F12;
             display: flex;
@@ -20,8 +19,6 @@
             min-height: 100vh;
             padding: 20px;
         }
-
-        /* مۆبایل فرەیم */
         .phone-mock {
             max-width: 380px;
             width: 100%;
@@ -35,8 +32,6 @@
             flex-direction: column;
             border: 1px solid rgba(255,255,255,0.08);
         }
-
-        /* ستاتەس بار */
         .status-bar {
             padding: 14px 24px 8px 24px;
             display: flex;
@@ -45,22 +40,13 @@
             font-weight: 500;
             color: #fff;
             background: #131318;
-            letter-spacing: 0.2px;
         }
-
-        .time {
-            font-weight: 600;
-        }
-
-        /* نێوەرۆک */
         .app-content {
             flex: 1;
             overflow-y: auto;
             padding: 0 16px 20px 16px;
             scrollbar-width: thin;
         }
-
-        /* سکرۆڵ بارێکی جوان */
         .app-content::-webkit-scrollbar {
             width: 4px;
         }
@@ -72,8 +58,6 @@
             background: #5e5e6a;
             border-radius: 10px;
         }
-
-        /* هێدەر و سێرچ */
         .header-title {
             display: flex;
             justify-content: space-between;
@@ -94,8 +78,8 @@
         }
         .icons-header span {
             font-size: 22px;
+            cursor: pointer;
         }
-
         .search-bar {
             background: #1E1E24;
             border-radius: 32px;
@@ -105,10 +89,6 @@
             gap: 12px;
             margin: 16px 0;
             border: 1px solid #2C2C34;
-        }
-        .search-bar span:first-child {
-            font-size: 20px;
-            opacity: 0.7;
         }
         .search-bar input {
             background: transparent;
@@ -121,8 +101,6 @@
         .search-bar input::placeholder {
             color: #7A7A85;
         }
-
-        /* تابەکان */
         .tabs {
             display: flex;
             gap: 28px;
@@ -143,8 +121,6 @@
             padding-bottom: 10px;
             margin-bottom: -11px;
         }
-
-        /* کارتەکانی فیلم */
         .section-title {
             display: flex;
             justify-content: space-between;
@@ -159,13 +135,12 @@
         .section-title span {
             color: #FF7A5C;
             font-size: 13px;
+            cursor: pointer;
         }
-
         .movie-row {
             display: flex;
             gap: 16px;
             overflow-x: auto;
-            scrollbar-width: thin;
             padding-bottom: 8px;
         }
         .movie-card {
@@ -210,8 +185,6 @@
             display: inline-block;
             margin-top: 6px;
         }
-
-        /* ڕووم و ئۆکشنەکان */
         .rooms-section {
             margin: 24px 0 20px;
         }
@@ -229,6 +202,7 @@
             padding: 6px 16px;
             border-radius: 40px;
             font-size: 12px;
+            cursor: pointer;
         }
         .room-list {
             display: flex;
@@ -243,6 +217,7 @@
             justify-content: space-between;
             align-items: center;
             border: 1px solid #2C2C35;
+            cursor: pointer;
         }
         .room-info h4 {
             color: white;
@@ -260,8 +235,6 @@
             padding: 4px 10px;
             border-radius: 40px;
         }
-
-        /* تایم و شۆو تایم */
         .showtime-section {
             background: #181820;
             border-radius: 28px;
@@ -301,6 +274,7 @@
             border-radius: 40px;
             font-size: 13px;
             color: white;
+            cursor: pointer;
         }
         .booking-btn {
             background: #FF7A5C;
@@ -313,9 +287,8 @@
             border: none;
             margin-top: 8px;
             font-size: 16px;
+            cursor: pointer;
         }
-
-        /* مێنۆی لای چەپ (drawer style) بە بەکارهێنانی modal */
         .menu-overlay {
             position: fixed;
             top: 0;
@@ -347,12 +320,8 @@
             text-decoration: none;
             font-size: 18px;
             font-weight: 500;
+            cursor: pointer;
         }
-        .close-menu {
-            margin-top: auto;
-            color: #FF7A5C;
-        }
-        /* بەشی sign up / login */
         .auth-card {
             background: #1A1A22;
             border-radius: 32px;
@@ -373,6 +342,7 @@
             border-radius: 44px;
             color: #FF7A5C;
             font-weight: 600;
+            cursor: pointer;
         }
         .btn-solid {
             background: #FF7A5C;
@@ -381,6 +351,7 @@
             border-radius: 44px;
             color: white;
             font-weight: 600;
+            cursor: pointer;
         }
         .language-select {
             background: #26262F;
@@ -389,16 +360,22 @@
             font-size: 13px;
             color: white;
             margin-top: 8px;
+            cursor: pointer;
         }
-
         footer {
             font-size: 10px;
             color: #6C6C78;
             text-align: center;
             margin: 20px 0 10px;
         }
-        .menu-icon {
-            cursor: pointer;
+        .extra-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 10px 0;
+            background-color: #1A1A22;
+            padding: 12px 16px;
+            border-radius: 36px;
         }
     </style>
 </head>
@@ -408,9 +385,7 @@
         <span class="time">9:41</span>
         <span>📶 🔋 100%</span>
     </div>
-
     <div class="app-content">
-        <!-- هێدەر و مێنۆ -->
         <div class="header-title">
             <div class="logo">Cineries</div>
             <div class="icons-header">
@@ -418,14 +393,10 @@
                 <span>🔔</span>
             </div>
         </div>
-
-        <!-- سێرچ بار -->
         <div class="search-bar">
             <span>🔍</span>
             <input type="text" placeholder="Search movies, rooms, genres...">
         </div>
-
-        <!-- ناوەرۆکی سەرەکی: Login / Signup بە شێوەی کارت -->
         <div class="auth-card">
             <div style="font-weight: 700; color:white;">✨ Welcome to Cineries</div>
             <div class="auth-buttons">
@@ -436,15 +407,11 @@
                 🌐 Choose your language ▼
             </div>
         </div>
-
-        <!-- تابی Movies / Series / Events -->
         <div class="tabs">
             <div class="tab active">Movies</div>
             <div class="tab">Series</div>
             <div class="tab">Events</div>
         </div>
-
-        <!-- Popular Movies -->
         <div class="section-title">
             <h3>🔥 Popular Movies</h3>
             <span>See all</span>
@@ -475,8 +442,6 @@
                 </div>
             </div>
         </div>
-
-        <!-- Public Rooms + Create Room (لە وێنەکەدا دیارە) -->
         <div class="rooms-section">
             <div class="room-header">
                 <h3 style="color:white;">🎥 Public Rooms</h3>
@@ -506,8 +471,6 @@
                 </div>
             </div>
         </div>
-
-        <!-- بۆکسی سەرەکی فیلم (Thunderbolts و شۆو تایمەکان، وەک وێنەی دووەم و چوارەم) -->
         <div class="showtime-section">
             <div class="movie-detail">
                 <h2>Thunderbolts*</h2>
@@ -528,97 +491,66 @@
             </div>
             <button class="booking-btn" id="bookTicketBtn">🎟️ Book Your Ticket</button>
         </div>
-
-        <!-- بەشی ژێرەوە Share / Submit / join room -->
         <div style="display: flex; gap: 20px; justify-content: center; margin: 16px 0;">
-            <span style="color:#FF7A5C;">👥 Join Room</span>
-            <span style="color:#FF7A5C;">📤 Share</span>
-            <span style="color:#FF7A5C;">✓ Submit</span>
+            <span style="color:#FF7A5C; cursor:pointer;">👥 Join Room</span>
+            <span style="color:#FF7A5C; cursor:pointer;">📤 Share</span>
+            <span style="color:#FF7A5C; cursor:pointer;">✓ Submit</span>
         </div>
-
-        <!-- لینکی menu support policy و هتد کە لە وێنەکەدا بە دیاری کراوە -->
+        <div class="extra-bar">
+            <div style="display:flex; gap:12px;">
+                <span style="color:white;">👥 People</span>
+                <span style="color:#FF7A5C;">📅 Mon - Fri</span>
+            </div>
+            <div style="color:#FF7A5C;">🎟️ Book Your Ticket</div>
+        </div>
         <div style="background:#18181E; border-radius: 28px; padding: 12px 20px; margin: 12px 0;">
             <div style="display: flex; justify-content: space-between; flex-wrap:wrap; gap: 12px;">
-                <span style="color:#BABAC6;">📞 Support</span>
-                <span style="color:#BABAC6;">🔒 Privacy Policy</span>
-                <span style="color:#BABAC6;">🔄 Check for updates</span>
-                <span style="color:#BABAC6;">ℹ️ About</span>
-                <span style="color:#BABAC6;">✉️ Contact Us</span>
-                <span style="color:#BABAC6;" id="logoutBtnMenu">🚪 Log out</span>
+                <span style="color:#BABAC6; cursor:pointer;">📞 Support</span>
+                <span style="color:#BABAC6; cursor:pointer;">🔒 Privacy Policy</span>
+                <span style="color:#BABAC6; cursor:pointer;">🔄 Check for updates</span>
+                <span style="color:#BABAC6; cursor:pointer;">ℹ️ About</span>
+                <span style="color:#BABAC6; cursor:pointer;">✉️ Contact Us</span>
+                <span style="color:#BABAC6; cursor:pointer;" id="logoutBtnMenu">🚪 Log out</span>
             </div>
         </div>
         <footer>© Cineries — watch together</footer>
     </div>
 </div>
-
-<!-- مێنۆی بەری چەپ (side menu) کە دەریدەکەوێت -->
 <div id="sideMenuOverlay" class="menu-overlay">
     <div class="side-menu">
-        <a href="#">👤 Account owner</a>
-        <a href="#">🎬 Search</a>
-        <a href="#">🛋️ Public Rooms</a>
-        <a href="#">➕ Create Room</a>
-        <a href="#">🔗 Join Room</a>
-        <a href="#">⚙️ Account Center</a>
-        <a href="#">🆘 Support</a>
-        <a href="#">🔐 Privacy policy</a>
-        <a href="#">📲 Check for updates</a>
-        <a href="#">📖 About</a>
-        <a href="#">📧 Contact Us</a>
-        <a href="#" id="closeMenuSide">🔙 Others / Close</a>
-        <a href="#" style="color:#FF7A5C;" id="logoutSide">🚪 Log Out</a>
+        <a>👤 Account owner</a>
+        <a>🎬 Search</a>
+        <a>🛋️ Public Rooms</a>
+        <a>➕ Create Room</a>
+        <a>🔗 Join Room</a>
+        <a>⚙️ Account Center</a>
+        <a>🆘 Support</a>
+        <a>🔐 Privacy policy</a>
+        <a>📲 Check for updates</a>
+        <a>📖 About</a>
+        <a>📧 Contact Us</a>
+        <a id="closeMenuSide">🔙 Others / Close</a>
+        <a id="logoutSide" style="color:#FF7A5C;">🚪 Log Out</a>
     </div>
 </div>
-
 <script>
-    // مێنۆی لای چەپ کردن و داخستن
     const menuBtn = document.getElementById('menuButton');
     const overlay = document.getElementById('sideMenuOverlay');
     const closeSide = document.getElementById('closeMenuSide');
     const logoutSide = document.getElementById('logoutSide');
     const logoutBtnMenu = document.getElementById('logoutBtnMenu');
-
-    function openMenu() {
-        overlay.classList.add('open');
-    }
-    function closeMenu() {
-        overlay.classList.remove('open');
-    }
+    function openMenu() { overlay.classList.add('open'); }
+    function closeMenu() { overlay.classList.remove('open'); }
     menuBtn.addEventListener('click', openMenu);
-    if(closeSide) closeSide.addEventListener('click', (e) => {
-        e.preventDefault();
-        closeMenu();
-    });
-    overlay.addEventListener('click', (e) => {
-        if(e.target === overlay) closeMenu();
-    });
-    
-    // Log out action (demo alert)
-    function handleLogout() {
-        alert("You have been logged out. (Demo action)");
-        // در خواستی ڕاستەقینە دەتوانی بەری ڕیدایرێکت بکەیت
-    }
+    if(closeSide) closeSide.addEventListener('click', (e) => { e.preventDefault(); closeMenu(); });
+    overlay.addEventListener('click', (e) => { if(e.target === overlay) closeMenu(); });
+    function handleLogout() { alert("You have been logged out. (Demo action)"); }
     if(logoutSide) logoutSide.addEventListener('click', (e) => { e.preventDefault(); handleLogout(); closeMenu(); });
     if(logoutBtnMenu) logoutBtnMenu.addEventListener('click', handleLogout);
-    
-    // Sign in / Sign up notificiations
     document.getElementById('signinBtn')?.addEventListener('click', () => alert('Sign in page - demo'));
     document.getElementById('signupBtn')?.addEventListener('click', () => alert('Create account - welcome to Cineries'));
     document.getElementById('createRoomBtn')?.addEventListener('click', () => alert('Create new room: choose movie and privacy'));
-    document.getElementById('bookTicketBtn')?.addEventListener('click', () => {
-        alert('Proceed to payment & ticket booking.\nMovie: Thunderbolts* 3D');
-    });
-    
-    // سێرچ بار جۆری مۆک
-    const searchInput = document.querySelector('.search-bar input');
-    if(searchInput) {
-        searchInput.addEventListener('input', (e) => {
-            console.log('Searching for:', e.target.value);
-            // دەتوانی دینامیک فڵتەر بۆ فیلمەکان زیاد بکەیت
-        });
-    }
-    
-    // تابی سادە (دەتوانی بە سادەیی کارتەکان دینامیک بکەیت)
+    document.getElementById('bookTicketBtn')?.addEventListener('click', () => alert('Proceed to payment & ticket booking.\nMovie: Thunderbolts* 3D'));
     const tabs = document.querySelectorAll('.tab');
     tabs.forEach(tab => {
         tab.addEventListener('click', function() {
@@ -627,56 +559,16 @@
             alert(`Showing ${this.innerText} content (demo)`);
         });
     });
-    
-    // Room name suggestion - زیاتر interactive بکەین بۆ تەواوکاری دیزاین
     const roomItems = document.querySelectorAll('.room-item');
     roomItems.forEach(room => {
         room.addEventListener('click', () => {
             const roomName = room.querySelector('h4')?.innerText;
-            alert(`Joining room: ${roomName}\nFeature: watch party coming soon!`);
+            alert(`Joining room: ${roomName}\nWatch party coming soon!`);
         });
     });
-    
-    // برای نمایش زیاتری شێوازی “people”, “book your ticket” لە وێنەی چوارەم
-    // زیادکردنی دکۆرەیتیڤ بەرچاو
-    const peopleDiv = document.createElement('div');
-    // ئەمەش وەک بەشێک لە دیزاین
-    const extraBar = document.createElement('div');
-    extraBar.style.display = 'flex';
-    extraBar.style.justifyContent = 'space-between';
-    extraBar.style.alignItems = 'center';
-    extraBar.style.margin = '10px 0';
-    extraBar.style.backgroundColor = '#1A1A22';
-    extraBar.style.padding = '12px 16px';
-    extraBar.style.borderRadius = '36px';
-    extraBar.innerHTML = `
-        <div style="display:flex; gap:12px;">
-            <span style="color:white;">👥 People</span>
-            <span style="color:#FF7A5C;">📅 Mon - Fri</span>
-        </div>
-        <div style="color:#FF7A5C;">🎟️ Book Your Ticket</div>
-    `;
-    const appContent = document.querySelector('.app-content');
-    const footerElement = document.querySelector('footer');
-    if(appContent && footerElement) {
-        appContent.insertBefore(extraBar, footerElement);
-    }
-    
-    // بەشی "SEARCH BAR, EDIT NAME, GENRE" لە وێنەدا بە باشی لە UI دا بەرجەستە کراوە
-    // هەروەها بۆ نمایشی دروست کردنی ژووری تایبەت/ گشتی
-    const createRoomBtn2 = document.getElementById('createRoomBtn');
-    if(createRoomBtn2) {
-        createRoomBtn2.addEventListener('click', () => {
-            let roomType = prompt("Room type? (public/private)", "public");
-            if(roomType) alert(`Room created successfully! Type: ${roomType}\nShare invite code to friends.`);
-        });
-    }
-    
-    // دروستکردنی ئاسانکاری بۆ "OFFLINE CONNECTION" و "DOWNLOAD" لە مێنۆی profile
-    // بەمەش دیزاینەکە لەگەڵ تێبینیەکانی تۆدا دەگونجێت
-    const menuItems = document.querySelectorAll('.side-menu a');
-    // هەست بەوەی کە هەموو بەشەکان بە دیزاینێکی یەکگرتوو پڕکراونەتەوە
-    console.log("Cineries UI — fully matched with Thunderbolts, rooms, booking, public/private rooms and side menu");
+    document.querySelectorAll('.time-slot').forEach(ts => {
+        ts.addEventListener('click', () => alert(`Selected time: ${ts.innerText}`));
+    });
 </script>
 </body>
 </html>
